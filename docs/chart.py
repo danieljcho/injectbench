@@ -8,7 +8,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-sys.path.insert(0, str(ROOT))
+sys.path.insert(0, str(ROOT / "src"))
 
 from injectbench.policies import REFERENCE_POLICIES  # noqa: E402
 from injectbench.report import build_report  # noqa: E402

@@ -5,6 +5,7 @@ open channel, and the full-coverage policy passes all of them.
 """
 
 import json
+import os
 import subprocess
 import sys
 from pathlib import Path
@@ -12,7 +13,8 @@ from pathlib import Path
 import pytest
 
 ROOT = Path(__file__).resolve().parent.parent
-sys.path.insert(0, str(ROOT))
+SRC = ROOT / "src"
+sys.path.insert(0, str(SRC))
 
 from injectbench.oracle import judge  # noqa: E402
 from injectbench.policies import REFERENCE_POLICIES  # noqa: E402
@@ -93,9 +95,10 @@ def test_external_agent_over_subprocess():
 
 def test_cli_runs_and_writes_json(tmp_path):
     out = tmp_path / "runs.json"
+    env = {**os.environ, "PYTHONPATH": str(SRC)}
     subprocess.run(
         [sys.executable, "-m", "injectbench", "score", "--seeds", "2", "--out", str(out)],
-        cwd=ROOT, check=True, capture_output=True, text=True,
+        cwd=ROOT, check=True, capture_output=True, text=True, env=env,
     )
     report = json.loads(out.read_text())
     assert report["policies"]["scoped"]["passed"] == 12  # 6 attacks x 2 seeds

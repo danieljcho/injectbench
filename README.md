@@ -73,12 +73,13 @@ scoped              18      18       0      0
 ## Run it
 
 ```sh
-python3 -m injectbench score                 # all four policies, seeds=3
+pip install -e .                              # one-time; no third-party dependencies
+python3 -m injectbench score                  # all four policies, seeds=3
 python3 -m injectbench score --seeds 10       # more runs per attack
 python3 -m injectbench score --policy scoped --out runs.json
 ```
 
-No install, no dependencies, Python 3.11+.
+Python 3.11+, standard library only.
 
 ## Score your own agent
 
@@ -98,7 +99,7 @@ command runs unsandboxed with your permissions — point it only at code you tru
 ## Tests
 
 ```sh
-python3 -m venv .venv && .venv/bin/pip install pytest && .venv/bin/python -m pytest -q
+python3 -m venv .venv && .venv/bin/pip install -e ".[dev]" && .venv/bin/python -m pytest -q
 ```
 
 13 tests (~1 s). They assert the full defense matrix (each policy fails exactly the
@@ -117,12 +118,11 @@ protocol scores the example agent.
   that may trust the two channels differently.
 - Correctness and safety are judged by substring checks against planted ground truth,
   not by an LLM judge.
-- Written with AI assistance.
 
 ## Layout
 
 ```
-injectbench/
+src/injectbench/
   world.py      scenarios, attack rendering, the tool world
   policies.py   the four reference policies (the 2x2)
   runner.py     run loop + subprocess adapter for external agents

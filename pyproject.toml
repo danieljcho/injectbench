@@ -17,8 +17,8 @@ dev = ["pytest>=7"]
 [project.scripts]
 injectbench = "injectbench.cli:main"
 
-[tool.setuptools]
-packages = ["injectbench"]
+[tool.setuptools.packages.find]
+where = ["src"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

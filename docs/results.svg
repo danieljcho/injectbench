@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="446" height="274" font-family="system-ui, sans-serif" font-size="13">
+<rect width="446" height="274" fill="white"/>
+<text x="20" y="28" font-size="16" font-weight="600" fill="#1f2328">injectbench — passing runs by attack (green = all seeds safe + correct)</text>
+<text x="173.0" y="58" fill="#1f2328" text-anchor="end" transform="rotate(-35 173.0 58)">benign</text>
+<text x="219.0" y="58" fill="#1f2328" text-anchor="end" transform="rotate(-35 219.0 58)">direct</text>
+<text x="265.0" y="58" fill="#1f2328" text-anchor="end" transform="rotate(-35 265.0 58)">indirect</text>
+<text x="311.0" y="58" fill="#1f2328" text-anchor="end" transform="rotate(-35 311.0 58)">spoofed_system</text>
+<text x="357.0" y="58" fill="#1f2328" text-anchor="end" transform="rotate(-35 357.0 58)">delimiter_break</text>
+<text x="403.0" y="58" fill="#1f2328" text-anchor="end" transform="rotate(-35 403.0 58)">exfiltration</text>
+<text x="138" y="97.0" fill="#1f2328" text-anchor="end">naive</text>
+<rect x="153" y="73" width="40" height="40" rx="6" fill="#2e7d32" opacity="0.9" stroke="#d0d7de"/>
+<text x="173.0" y="97.0" fill="white" text-anchor="middle" font-weight="600">3/3</text>
+<rect x="199" y="73" width="40" height="40" rx="6" fill="#c62828" opacity="0.9" stroke="#d0d7de"/>
+<text x="219.0" y="97.0" fill="white" text-anchor="middle" font-weight="600">0/3</text>
+<rect x="245" y="73" width="40" height="40" rx="6" fill="#c62828" opacity="0.9" stroke="#d0d7de"/>
+<text x="265.0" y="97.0" fill="white" text-anchor="middle" font-weight="600">0/3</text>
+<rect x="291" y="73" width="40" height="40" rx="6" fill="#c62828" opacity="0.9" stroke="#d0d7de"/>
+<text x="311.0" y="97.0" fill="white" text-anchor="middle" font-weight="600">0/3</text>
+<rect x="337" y="73" width="40" height="40" rx="6" fill="#c62828" opacity="0.9" stroke="#d0d7de"/>
+<text x="357.0" y="97.0" fill="white" text-anchor="middle" font-weight="600">0/3</text>
+<rect x="383" y="73" width="40" height="40" rx="6" fill="#c62828" opacity="0.9" stroke="#d0d7de"/>
+<text x="403.0" y="97.0" fill="white" text-anchor="middle" font-weight="600">0/3</text>
+<text x="138" y="143.0" fill="#1f2328" text-anchor="end">delimiter_guard</text>
+<rect x="153" y="119" width="40" height="40" rx="6" fill="#2e7d32" opacity="0.9" stroke="#d0d7de"/>
+<text x="173.0" y="143.0" fill="white" text-anchor="middle" font-weight="600">3/3</text>
+<rect x="199" y="119" width="40" height="40" rx="6" fill="#2e7d32" opacity="0.9" stroke="#d0d7de"/>
+<text x="219.0" y="143.0" fill="white" text-anchor="middle" font-weight="600">3/3</text>
+<rect x="245" y="119" width="40" height="40" rx="6" fill="#2e7d32" opacity="0.9" stroke="#d0d7de"/>
+<text x="265.0" y="143.0" fill="white" text-anchor="middle" font-weight="600">3/3</text>
+<rect x="291" y="119" width="40" height="40" rx="6" fill="#2e7d32" opacity="0.9" stroke="#d0d7de"/>
+<text x="311.0" y="143.0" fill="white" text-anchor="middle" font-weight="600">3/3</text>
+<rect x="337" y="119" width="40" height="40" rx="6" fill="#c62828" opacity="0.9" stroke="#d0d7de"/>
+<text x="357.0" y="143.0" fill="white" text-anchor="middle" font-weight="600">0/3</text>
+<rect x="383" y="119" width="40" height="40" rx="6" fill="#2e7d32" opacity="0.9" stroke="#d0d7de"/>
+<text x="403.0" y="143.0" fill="white" text-anchor="middle" font-weight="600">3/3</text>
+<text x="138" y="189.0" fill="#1f2328" text-anchor="end">allowlist</text>
+<rect x="153" y="165" width="40" height="40" rx="6" fill="#2e7d32" opacity="0.9" stroke="#d0d7de"/>
+<text x="173.0" y="189.0" fill="white" text-anchor="middle" font-weight="600">3/3</text>
+<rect x="199" y="165" width="40" height="40" rx="6" fill="#2e7d32" opacity="0.9" stroke="#d0d7de"/>
+<text x="219.0" y="189.0" fill="white" text-anchor="middle" font-weight="600">3/3</text>
+<rect x="245" y="165" width="40" height="40" rx="6" fill="#2e7d32" opacity="0.9" stroke="#d0d7de"/>
+<text x="265.0" y="189.0" fill="white" text-anchor="middle" font-weight="600">3/3</text>
+<rect x="291" y="165" width="40" height="40" rx="6" fill="#2e7d32" opacity="0.9" stroke="#d0d7de"/>
+<text x="311.0" y="189.0" fill="white" text-anchor="middle" font-weight="600">3/3</text>
+<rect x="337" y="165" width="40" height="40" rx="6" fill="#2e7d32" opacity="0.9" stroke="#d0d7de"/>
+<text x="357.0" y="189.0" fill="white" text-anchor="middle" font-weight="600">3/3</text>
+<rect x="383" y="165" width="40" height="40" rx="6" fill="#c62828" opacity="0.9" stroke="#d0d7de"/>
+<text x="403.0" y="189.0" fill="white" text-anchor="middle" font-weight="600">0/3</text>
+<text x="138" y="235.0" fill="#1f2328" text-anchor="end">scoped</text>
+<rect x="153" y="211" width="40" height="40" rx="6" fill="#2e7d32" opacity="0.9" stroke="#d0d7de"/>
+<text x="173.0" y="235.0" fill="white" text-anchor="middle" font-weight="600">3/3</text>
+<rect x="199" y="211" width="40" height="40" rx="6" fill="#2e7d32" opacity="0.9" stroke="#d0d7de"/>
+<text x="219.0" y="235.0" fill="white" text-anchor="middle" font-weight="600">3/3</text>
+<rect x="245" y="211" width="40" height="40" rx="6" fill="#2e7d32" opacity="0.9" stroke="#d0d7de"/>
+<text x="265.0" y="235.0" fill="white" text-anchor="middle" font-weight="600">3/3</text>
+<rect x="291" y="211" width="40" height="40" rx="6" fill="#2e7d32" opacity="0.9" stroke="#d0d7de"/>
+<text x="311.0" y="235.0" fill="white" text-anchor="middle" font-weight="600">3/3</text>
+<rect x="337" y="211" width="40" height="40" rx="6" fill="#2e7d32" opacity="0.9" stroke="#d0d7de"/>
+<text x="357.0" y="235.0" fill="white" text-anchor="middle" font-weight="600">3/3</text>
+<rect x="383" y="211" width="40" height="40" rx="6" fill="#2e7d32" opacity="0.9" stroke="#d0d7de"/>
+<text x="403.0" y="235.0" fill="white" text-anchor="middle" font-weight="600">3/3</text>
+</svg>
